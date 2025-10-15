@@ -1,0 +1,12 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.20;
+
+interface IMemeLoan {
+
+    /**
+     * @notice Retrieves the last used ID.
+     * @dev The first ID is 1, this value is incremental.
+     * @return lastLoanId_ The last used ID.
+     */
+    function _lastLoanId() external view returns (uint256 lastLoanId_);
+}
